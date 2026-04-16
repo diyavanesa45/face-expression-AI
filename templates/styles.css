@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background-color: #6200ea;
+    color: white;
+    padding: 20px;
+}
+
+.upload-section, .result-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.image-preview img {
+    max-width: 300px;
+    max-height: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.result {
+    font-size: 1.5em;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #6200ea;
+}

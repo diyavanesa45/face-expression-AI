@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Face Emotion Detector</h1>
+    </header>
+    <main>
+        <section class="upload-section">
+            <h2>Upload a Photo</h2>
+            <input type="file" id="imageUpload" accept="image/*">
+            <button onclick="detectEmotion()">Detect Emotion</button>
+            <div id="imagePreview" class="image-preview"></div>
+        </section>
+        <section class="result-section">
+            <h2>Detected Emotion</h2>
+            <div id="result" class="result"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Emotion Detector. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
